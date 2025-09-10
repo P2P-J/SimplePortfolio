@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Bogeun Portfolio</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <img
+            src="FullStackLogo.png"
+            alt="Full Stack Logo"
+            style="height: 100px; width: auto"
+          />
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1>안녕하시와요 <br />보근이의 포트폴리오</h1>
+          <p class="subtitle">풀스택 개발자</p>
+          <p>프로그래머스 풀스택 데브코스 8기 친구들아 화이팅!</p>
+          <div class="cta-buttons"></div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-animation">
+            <div style="color: #06b6d4">안녕하세요</div>
+            <div style="color: #8b5cf6">const Developer = {</div>
+            <div>
+              &nbsp;&nbsp;name: <span style="color: #10b981">조보근</span>,
+            </div>
+            <div>
+              &nbsp;&nbsp;skills : [<span style="color: #10b981">'React'</span>,
+              <span style="color: #10b981">'Javascript'</span>,
+              <span style="color: #10b981">'Html'</span>,
+              <span style="color: #10b981">'CSS'</span>,
+              <span style="color: #10b981">'Node.js'</span>],
+            </div>
+            <div>
+              &nbsp;&nbsp; passion :
+              <span style="color: #10b981">'무한대'</span>
+            </div>
+            <div style="color: #8b5cf6">};</div>
+            <br />
+            <div class="typing">
+              console.log('Let\'s build something amazing!');
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About 섹션 -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-image fade-in">
+            <div class="profile-img">👨‍💻</div>
+          </div>
+          <div class="about-text fade-in">
+            <h3>개발자 지망생 조보근</h3>
+            <p>
+              풀스택 개발자를 꿈꾸는 코린이 | 생각만 하던 아이디어를 직접
+              만들어서 사람들이 "어? 이거 좋네!" 라고 말해줄때 가장
+              행복해집니다ㅎㅎ
+            </p>
+            <p>
+              새로운 기술을 학습하는 것을 즐기며, 팀워크를 통해 더 나은 결과를
+              만들어내는 것을 중요하게 생각합니다. 여러 편리하고 신박한
+              서비스들을 만들어 많은 사람들이 재밌게 이용해주는 것이 저의
+              목표입니다.
+            </p>
+            <div class="skills-list">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Javascript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills 섹션 -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>🎨 Frontend</h3>
+            <div class="skill-item">
+              <span>HTML / CSS</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span>React / JavaScript</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 75%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>🗄️ Database & DevOps</h3>
+            <div class="skill-item">
+              <span>Git / CI/CD</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 25%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects 섹션 -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img src="bookmark-128.png" alt="Chat Bookmark" />
+            </div>
+            <div class="project-content">
+              <h3>Chat Bookmark</h3>
+              <p>
+                ⭐ 각 ChatGPT 메시지 말풍선 옆에 북마크 버튼 추가<br />
+                🔄 ⭐/✔️ 클릭으로 북마크 추가/해제 토글<br />
+                📜 북마크된 메시지의 첫 줄 스니펫 저장<br />
+                📑 확장 팝업에서 전체 북마크 확인 (메시지 순 오름차순 정렬)<br />
+                🔍 팝업 내 항목 클릭 시 해당 메시지로 스크롤<br />
+                🗑️ 팝업에서 개별 북마크 삭제
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Javascript</span>
+                <span class="project-tag">Html</span>
+                <span class="project-tag">CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/P2P-J/Chat_Marker">GitHub</a>
+                <a
+                  href="https://chromewebstore.google.com/detail/chatgpt-bookmark/afbhkjccfninajblgfhmbofgfbcpjhmj?hl=ko&utm_source=ext_sidebar"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image"><img src="icon128.png" /></div>
+            <div class="project-content">
+              <h3>AutoPlay</h3>
+              <p>
+                🎬Autoplay - Aen<br /><br />
+                강의가 끝나면 자동으로 다음 강의를 재생해주는 똑똑한 Chrome 확장
+                프로그램<br /><br />
+                ✨ 주요 기능<br /><br />
+                🎬 자동 다음 강의 재생 : 영상이 끝나면 자동으로 다음 강의로
+                이동<br />
+                ▶️ 자동 영상 재생 : 새 강의 페이지에서 영상 자동 재생<br />
+                🌐 모든 사이트 지원 : 어떤 온라인 강의 플랫폼이든 작동(아마
+                될것같은데, 크롬과 Brave에서만 확인해봄.)<br />
+                🎛️ 간편한 ON/OFF : 원클릭으로 기능 활성화/비활성화<br />
+                💾 설정 저장 : 브라우저를 껐다 켜도 설정 유지<br />
+                🚀 가벼움 : 백그라운드에서 조용히 작동
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Javascript</span>
+                <span class="project-tag">Html</span>
+                <span class="project-tag">CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/P2P-J/AutoPlay">GitHub</a>
+                <a href="#">Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">📱</div>
+            <div class="project-content">
+              <h3>Calculator</h3>
+              <p>실시간으로 계산을 해주는 멋진 계산기!</p>
+              <div class="project-tags">
+                <span class="project-tag">Html</span>
+                <span class="project-tag">CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/P2P-J/calculator">GitHub</a>
+                <a href="https://p2p-j.github.io/calculator/">Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contant 섹션 -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title" style="color: white">Contant</h2>
+        <div class="contact-content">
+          <div class="contact-info" fade-in>
+            <h3>연락처</h3>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <h4>Email</h4>
+                <p>olnn712@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🐱</div>
+              <div>
+                <h4>깃허브</h4>
+                <p>https://github.com/P2P-J</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🌍</div>
+              <div>
+                <h4>위치</h4>
+                <p>대한민국 평택</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 푸터쪽 -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 조보근. All Rights reserved</p>
+        <p style="margin-top: 1rem; color: #666">
+          안녕 <span class="heart">❤️</span> 프로그래머스 친구들
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
